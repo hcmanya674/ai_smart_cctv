@@ -1,0 +1,31 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environment
+.venv/
+venv/
+
+# Model files (download separately)
+models/
+*.safetensors
+*.onnx
+*.pth
+*.pt
+*.bin
+
+# Generated embeddings
+metadata/*.npz
+
+# Generated output
+tracking_output/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

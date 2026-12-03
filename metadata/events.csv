@@ -1,0 +1,17 @@
+camera_name,video_name,object_class,track_id,start_time,end_time,duration_seconds,observations,start_x,start_y,end_x,end_y,net_displacement_pixels,average_speed_pixels_per_second,movement_status,direction
+entrance,entrance.mp4,car,1,0.2,9.8,9.6,49,303.38,189.25,302.15,188.86,1.29,0.13,STATIONARY,NO SIGNIFICANT DIRECTION
+entrance,entrance.mp4,car,13,5.4,9.8,4.4,23,76.34,232.07,534.96,125.84,470.76,106.99,MOVING,RIGHT
+entrance,entrance.mp4,handbag,9,1.2,4.0,2.8,12,391.02,213.91,81.18,344.94,336.41,120.15,MOVING,LEFT
+entrance,entrance.mp4,person,2,0.4,8.2,7.8,40,225.69,285.72,661.88,154.15,455.6,58.41,MOVING,RIGHT
+entrance,entrance.mp4,person,3,0.4,1.4,1.0,6,505.59,370.77,338.16,450.76,185.56,185.56,HIGH MOVEMENT,LEFT
+entrance,entrance.mp4,person,4,0.4,4.4,4.0,21,446.01,190.99,16.67,319.92,448.28,112.07,MOVING,LEFT
+entrance,entrance.mp4,person,6,0.6,5.8,5.2,27,333.16,336.06,742.41,418.71,417.51,80.29,MOVING,RIGHT
+entrance,entrance.mp4,person,7,0.6,9.8,9.2,47,418.75,97.73,612.02,120.05,194.55,21.15,MOVING,RIGHT
+entrance,entrance.mp4,person,8,0.6,1.8,1.2,5,134.13,403.88,130.02,321.21,82.77,68.98,MOVING,UP
+entrance,entrance.mp4,person,9,4.4,9.8,5.4,28,50.04,410.49,567.02,171.8,569.42,105.45,MOVING,RIGHT
+entrance,entrance.mp4,person,10,4.8,9.8,5.0,26,675.73,223.62,617.89,280.54,81.15,16.23,MOVING,LEFT
+entrance,entrance.mp4,person,12,5.2,9.8,4.6,24,158.56,381.06,502.32,169.27,403.76,87.77,MOVING,RIGHT
+entrance,entrance.mp4,person,14,6.6,8.2,1.6,9,379.57,68.6,407.2,67.53,27.65,17.28,MOVING,RIGHT
+entrance,entrance.mp4,person,15,7.6,9.8,2.2,12,710.59,219.62,712.75,216.97,3.42,1.55,STATIONARY,NO SIGNIFICANT DIRECTION
+entrance,entrance.mp4,person,16,8.0,9.8,1.8,10,176.76,137.7,218.63,121.78,44.79,24.89,MOVING,RIGHT
+entrance,entrance.mp4,truck,0,0.2,2.0,1.8,10,504.05,100.76,696.1,107.08,192.15,106.75,MOVING,RIGHT
